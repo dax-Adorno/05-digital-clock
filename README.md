@@ -6,6 +6,7 @@
 
 ## Demo
 
+![Project Demo](assets/demo.gif)
 
 ## More Projects
 
